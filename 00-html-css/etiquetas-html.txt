@@ -1,0 +1,109 @@
+A continuación se describe la funcionalidad y sintaxis de cada etiqueta utilizada en el archivo `00-html-css/index.html`:
+
+1. **<!DOCTYPE html>**:
+   - **Funcionalidad**: Define el tipo de documento como HTML5.
+   - **Sintaxis**: `<!DOCTYPE html>`
+
+2. **<html>**:
+   - **Funcionalidad**: Raíz del documento HTML. Contiene todos los demás elementos.
+   - **Sintaxis**: `<html lang="es"> ... </html>`
+
+3. **<head>**:
+   - **Funcionalidad**: Contiene metadatos del documento, como el título, enlaces a hojas de estilo y scripts.
+   - **Sintaxis**: `<head> ... </head>`
+
+4. **<title>**:
+   - **Funcionalidad**: Define el título del documento, que aparece en la pestaña del navegador.
+   - **Sintaxis**: `<title>DevJobs - Inicio</title>`
+
+5. **<meta>**:
+   - **Funcionalidad**: Proporciona metadatos sobre el documento, como el conjunto de caracteres o la descripción.
+   - **Sintaxis**: `<meta charset="UTF-8" />` o `<meta name="description" content="Encuentra las mejores ofertas de trabajo para desarrolladores en DevJobs.">`
+
+6. **<link>**:
+   - **Funcionalidad**: Enlaza recursos externos, como hojas de estilo.
+   - **Sintaxis**: `<link rel="stylesheet" href="./styles.css" />`
+
+7. **<body>**:
+   - **Funcionalidad**: Contiene el contenido visible de la página.
+   - **Sintaxis**: `<body> ... </body>`
+
+8. **<header>**:
+   - **Funcionalidad**: Representa un grupo de contenido introductorio o de navegación.
+   - **Sintaxis**: `<header> ... </header>`
+
+9. **<h1>**:
+   - **Funcionalidad**: Define un encabezado de nivel 1, el más importante.
+   - **Sintaxis**: `<h1> ... </h1>`
+
+10. **<svg>**:
+    - **Funcionalidad**: Define gráficos vectoriales escalables.
+    - **Sintaxis**: `<svg fill="none" stroke="currentColor" ... > ... </svg>`
+
+11. **<polyline>**:
+    - **Funcionalidad**: Define una forma compuesta por líneas rectas conectadas.
+    - **Sintaxis**: `<polyline points="16 18 22 12 16 6"></polyline>`
+
+12. **<nav>**:
+    - **Funcionalidad**: Define un bloque de enlaces de navegación.
+    - **Sintaxis**: `<nav> ... </nav>`
+
+13. **<a>**:
+    - **Funcionalidad**: Define un hipervínculo.
+    - **Sintaxis**: `<a href="empleos.html">Empleos</a>`
+
+14. **<div>**:
+    - **Funcionalidad**: Define una sección genérica en el documento.
+    - **Sintaxis**: `<div> ... </div>`
+
+15. **<main>**:
+    - **Funcionalidad**: Representa el contenido principal del documento.
+    - **Sintaxis**: `<main> ... </main>`
+
+16. **<section>**:
+    - **Funcionalidad**: Define una sección en el documento.
+    - **Sintaxis**: `<section> ... </section>`
+
+17. **<img>**:
+    - **Funcionalidad**: Inserta una imagen en el documento.
+    - **Sintaxis**: `<img src="./background.webp" width="200" />`
+
+18. **<p>**:
+    - **Funcionalidad**: Define un párrafo de texto.
+    - **Sintaxis**: `<p> ... </p>`
+
+19. **<form>**:
+    - **Funcionalidad**: Define un formulario para la entrada de datos.
+    - **Sintaxis**: `<form role="search"> ... </form>`
+
+20. **<path>**:
+    - **Funcionalidad**: Define una ruta en un gráfico SVG.
+    - **Sintaxis**: `<path stroke="none" d="M0 0h24v24H0z" fill="none" />`
+
+21. **<input>**:
+    - **Funcionalidad**: Define un campo de entrada en un formulario.
+    - **Sintaxis**: `<input required type="text" placeholder="Buscar empleos por título, habilidad o empresa">`
+
+22. **<button>**:
+    - **Funcionalidad**: Define un botón clicable.
+    - **Sintaxis**: `<button disabled type="submit">Buscar</button>`
+
+23. **<h2>**:
+    - **Funcionalidad**: Define un encabezado de nivel 2.
+    - **Sintaxis**: `<h2> ... </h2>`
+
+24. **<footer>**:
+    - **Funcionalidad**: Define un pie de página para un documento o sección.
+    - **Sintaxis**: `<footer> ... </footer>`
+
+25. **<article>**:
+    - **Funcionalidad**: Define un contenido independiente y autocontenido.
+    - **Sintaxis**: `<article> ... </article>`
+
+26. **<h3>**:
+    - **Funcionalidad**: Define un encabezado de nivel 3.
+    - **Sintaxis**: `<h3> ... </h3>`
+
+27. **<small>**:
+    - **Funcionalidad**: Define texto pequeño, como derechos de autor.
+    - **Sintaxis**: `<small>&copy; 2025 DevJobs. Todos los derechos reservados.</small>`
